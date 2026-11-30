@@ -7,8 +7,7 @@
 Python developer automating everything with Notion · Open source newcomer
 
 [![Blog](https://img.shields.io/badge/Blog-soyet.icu-2f80ed?style=flat-square&logo=hashnode&logoColor=white)](https://soyet.icu)
-[![HIT](https://img.shields.io/badge/Harbin_Institute_of_Technology-8B0012?style=flat-square)](https://www.hit.edu.cn)
-[![Location](https://img.shields.io/badge/Wuxi,_Jiangsu-555?style=flat-square&logo=googlemaps&logoColor=white)](#)
+
 [![Profile Views](https://komarev.com/ghpvc/?username=tsinglinrain&style=flat-square&color=2f80ed&label=Views)](https://github.com/tsinglinrain)
 
 </div>
