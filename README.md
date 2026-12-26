@@ -6,9 +6,6 @@
 
 Python developer automating everything with Notion · Open source newcomer
 
-[![Blog](https://img.shields.io/badge/Blog-soyet.icu-2f80ed?style=flat-square&logo=hashnode&logoColor=white)](https://soyet.icu)
-
-[![Profile Views](https://komarev.com/ghpvc/?username=tsinglinrain&style=flat-square&color=2f80ed&label=Views)](https://github.com/tsinglinrain)
 
 </div>
 
